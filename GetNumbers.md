@@ -1,4 +1,4 @@
-[[<< go back](https://github.com/s00d/onlinesim-ruby-api/wiki)]
+[[<< go back](https://github.com/s00d/onlinesim-ruby-api/wiki)] [[go next >>](https://github.com/s00d/onlinesim-ruby-api/wiki/GetRent)]
 
 # Diagram
 
