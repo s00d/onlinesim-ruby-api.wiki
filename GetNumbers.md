@@ -6,6 +6,7 @@
 
 ```ruby
 require 'onlinesim'
+driver = OnlineSim::Driver.new(:apikey => 'TOKEN').numbers
 ```
 
 # Example
