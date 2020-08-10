@@ -1,9 +1,10 @@
 # Onlinesim Ruby API
 
-
 Wrapper for automatic reception of SMS-messages by onlinesim.ru
 
-[![Gem Version](https://badge.fury.io/rb/onlinesim.svg)](https://badge.fury.io/rb/onlinesim)
+## Where apikey?
+
+You need to create an account [HERE](https://onlinesim.ru/auth/register) and go to profile to get [APIKEY](https://onlinesim.ru/v2/pages/profile)
 
 ### Installation
 You can install or upgrade package with:
